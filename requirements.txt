@@ -1,0 +1,9 @@
+streamlit 
+edge-tts 
+imageio-ffmpeg 
+openai 
+pillow 
+numpy 
+rembg 
+onnxruntime 
+qrcode[pil]
